@@ -1,0 +1,7 @@
+/docs
+/scripts
+/design-backups
+*.log
+.next
+.taste-skill
+/AGENTS.md

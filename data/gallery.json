@@ -1,0 +1,232 @@
+[
+ {
+  "group": "Stay",
+  "key": "g0-0",
+  "alt": "Private plunge pool of The Sanctuary"
+ },
+ {
+  "group": "Stay",
+  "key": "g0-1",
+  "alt": "The Sanctuary glowing through its glass doors at dusk"
+ },
+ {
+  "group": "Stay",
+  "key": "g0-2",
+  "alt": "Evening light inside The Sanctuary"
+ },
+ {
+  "group": "Stay",
+  "key": "g0-3",
+  "alt": "King bed inside The Sanctuary"
+ },
+ {
+  "group": "Stay",
+  "key": "g0-4",
+  "alt": "Timber and linen details in The Sanctuary"
+ },
+ {
+  "group": "Stay",
+  "key": "g0-5",
+  "alt": "Open-air shower in The Sanctuary"
+ },
+ {
+  "group": "Stay",
+  "key": "g0-6",
+  "alt": "Framed print above the bed in a Kalm room"
+ },
+ {
+  "group": "Stay",
+  "key": "g0-7",
+  "alt": "Terrace of The Flow island suite"
+ },
+ {
+  "group": "Stay",
+  "key": "g0-8",
+  "alt": "Bedside lamp and linen in an island suite"
+ },
+ {
+  "group": "Stay",
+  "key": "g0-9",
+  "alt": "Bedside table in The Nest"
+ },
+ {
+  "group": "Stay",
+  "key": "g0-10",
+  "alt": "Garden view from The Sanctuary"
+ },
+ {
+  "group": "Stay",
+  "key": "g0-11",
+  "alt": "Folded Kalm towels in a guest room"
+ },
+ {
+  "group": "Eat & Drink",
+  "key": "g1-0",
+  "alt": "Kalm Kitchen dining room under a timber roof"
+ },
+ {
+  "group": "Eat & Drink",
+  "key": "g1-1",
+  "alt": "Table set for a meal at Kalm Kitchen"
+ },
+ {
+  "group": "Eat & Drink",
+  "key": "g1-2",
+  "alt": "Shared plates at Kalm Kitchen"
+ },
+ {
+  "group": "Eat & Drink",
+  "key": "g1-3",
+  "alt": "Kalm entrance lit at dusk"
+ },
+ {
+  "group": "Eat & Drink",
+  "key": "g1-4",
+  "alt": "Breakfast plates and drinks at Kalm Kitchen"
+ },
+ {
+  "group": "Eat & Drink",
+  "key": "g1-5",
+  "alt": "Iced coffee at Kalm Kitchen"
+ },
+ {
+  "group": "Eat & Drink",
+  "key": "g1-6",
+  "alt": "Poolside seating at Kalm Kitchen"
+ },
+ {
+  "group": "Eat & Drink",
+  "key": "g1-7",
+  "alt": "Dining corner with orange cushions at Kalm Kitchen"
+ },
+ {
+  "group": "Eat & Drink",
+  "key": "g1-8",
+  "alt": "Cocktail at the Kalm bar"
+ },
+ {
+  "group": "Spaces",
+  "key": "g2-0",
+  "alt": "Open-air Movement Shala in the joglo"
+ },
+ {
+  "group": "Spaces",
+  "key": "g2-1",
+  "alt": "Garden seating outside the Cowork Lounge"
+ },
+ {
+  "group": "Spaces",
+  "key": "g2-2",
+  "alt": "Movement Shala set up with mats and bolsters"
+ },
+ {
+  "group": "Spaces",
+  "key": "g2-3",
+  "alt": "Work tables in the Cowork Lounge"
+ },
+ {
+  "group": "Spaces",
+  "key": "g2-4",
+  "alt": "Cowork Lounge with pendant lights"
+ },
+ {
+  "group": "Spaces",
+  "key": "g2-5",
+  "alt": "Woven chair in the Cowork Lounge"
+ },
+ {
+  "group": "Around Kalm",
+  "key": "g3-0",
+  "alt": "Timber corridor leading into the garden"
+ },
+ {
+  "group": "Around Kalm",
+  "key": "g3-1",
+  "alt": "Entry to Kalm with timber screens"
+ },
+ {
+  "group": "Around Kalm",
+  "key": "g3-2",
+  "alt": "Tropical greenery around the villas"
+ },
+ {
+  "group": "Around Kalm",
+  "key": "g3-3",
+  "alt": "Garden walkway between the villas"
+ },
+ {
+  "group": "Around Kalm",
+  "key": "g3-4",
+  "alt": "Main pool with fringed umbrellas"
+ },
+ {
+  "group": "Around Kalm",
+  "key": "g3-5",
+  "alt": "Day bed at the Pool Bar"
+ },
+ {
+  "group": "Around Kalm",
+  "key": "g3-6",
+  "alt": "Loungers beside the main pool"
+ },
+ {
+  "group": "Around Kalm",
+  "key": "g3-7",
+  "alt": "Carved artwork in a timber-lined room"
+ },
+ {
+  "group": "Around Kalm",
+  "key": "g3-8",
+  "alt": "Kalm Kitchen open to the garden"
+ },
+ {
+  "group": "Island Life",
+  "key": "g4-0",
+  "alt": "Jungutbatu village and Mount Agung"
+ },
+ {
+  "group": "Island Life",
+  "key": "g4-1",
+  "alt": "Aerial view of a boat over seaweed farms"
+ },
+ {
+  "group": "Island Life",
+  "key": "g4-2",
+  "alt": "Palm trees against the sky"
+ },
+ {
+  "group": "Island Life",
+  "key": "g4-3",
+  "alt": "Mount Agung beyond the Shipwrecks break"
+ },
+ {
+  "group": "Island Life",
+  "key": "g4-4",
+  "alt": "Clear turquoise water off Nusa Lembongan"
+ },
+ {
+  "group": "Island Life",
+  "key": "g4-5",
+  "alt": "Quiet beach cove on the island"
+ },
+ {
+  "group": "Island Life",
+  "key": "g4-6",
+  "alt": "Boats moored on the water"
+ },
+ {
+  "group": "Island Life",
+  "key": "g4-7",
+  "alt": "Boat on green water off the coast"
+ },
+ {
+  "group": "Island Life",
+  "key": "g4-8",
+  "alt": "Sunset over the coast"
+ },
+ {
+  "group": "Island Life",
+  "key": "g4-9",
+  "alt": "Twin beds in The Flow"
+ }
+]

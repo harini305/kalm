@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.vercel
+.env*
+.taste-skill
+*.log
+# audit documents, original source assets and build-time scripts stay local
+/docs/
+/scripts/
+/design-backups/
